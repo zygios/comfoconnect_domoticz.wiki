@@ -9,5 +9,5 @@ Zehnder control mode:
 ![Zehnder air unit control](https://github.com/zygios/comfoconnect_domoticz/blob/main/Zehnder_mode.JPG) 
 
 Mqtt messages in from Zehnder and out to Domoticz flow:
-![Node-red flow](https://github.com/zygios/comfoconnect_domoticz/blob/main/Zehnder_Node_red_flow.JPG_
+![Node-red flow](https://github.com/zygios/comfoconnect_domoticz/blob/main/Zehnder_Node_red_flow.JPG)
 
